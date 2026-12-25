@@ -26,6 +26,8 @@ The steps below use a virtual environment for each simulator. On Windows, use
 
 ## Laser simulator
 
+![Laser simulator with seven burned circles and a power test](screenshots/laser-simulator.png)
+
 ```bash
 cd laser-simulator
 python3 -m venv .venv
@@ -53,6 +55,8 @@ window; click **Save settings** to keep them. The work area is 400 x 400 mm. Set
 it to 363 x 273 mm to match the Falcon A1 Pro.
 
 ## Camera simulator
+
+![Control page of the camera simulator](screenshots/camera-simulator.png)
 
 ```bash
 cd camera-simulator
