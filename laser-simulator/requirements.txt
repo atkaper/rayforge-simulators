@@ -1,0 +1,3 @@
+# No packages needed: the laser simulator only uses the Python standard library.
+# Tkinter is part of it, but pip cannot install it when it is missing.
+# On Debian/Ubuntu, use: sudo apt install python3-tk
