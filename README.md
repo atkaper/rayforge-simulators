@@ -169,7 +169,8 @@ Dot card:
 | Row Offset | 10 mm |
 | Dot Diameter | 8 mm |
 
-Rayforge 1.15.0-beta7 does not detect the dot card in these photos. This needs
+Detecting the dot card in these photos needs a Rayforge version newer than
+1.15.0-beta7, with
 [pull request #1035](https://github.com/rayforge-org/rayforge/pull/1035).
 
 ### 4. Align the image
